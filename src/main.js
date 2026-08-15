@@ -1,12 +1,12 @@
 import "./style.css";
 
 const skills = [
-  { name: "Process Simulation", tools: "Aspen HYSYS, VMGSim, PVTsim" },
-  { name: "Process Safety", tools: "HAZOP, LOPA, ISO audit" },
-  { name: "Pipeline Hydraulics", tools: "HTRI, P&ID, pump sizing" },
-  { name: "Reservoir Engineering", tools: "ECLIPSE, CMG, MRST" },
-  { name: "Drilling Analytics", tools: "WITSML, real-time surveillance" },
-  { name: "Data & Programming", tools: "Python, SQL, Spotfire, ML" },
+  { name: "Marine Cargo Operations", tools: "Stevedoring, stowage, cargo planning" },
+  { name: "Process Optimization", tools: "Lean, six sigma, bottleneck analysis" },
+  { name: "Project Management", tools: "Stakeholder coordination, scheduling" },
+  { name: "Data & Business Analytics", tools: "Python, SQL, Excel, dashboarding" },
+  { name: "Industrial Engineering", tools: "Layout, throughput, SOP design" },
+  { name: "HSE & Compliance", tools: "Port & marine safety, permits" },
 ];
 
 const grid = document.getElementById("skills-grid");
